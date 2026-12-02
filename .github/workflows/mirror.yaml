@@ -16,7 +16,7 @@ jobs:
     if: github.repository == 'aspect-build/rules_aws'
     steps:
       - uses: actions/checkout@v6
-      - uses: aspect-build/setup-aspect@c22a8f64fb38f82f59ce809cd7eb9f8ae096da44 # v2026.23.2
+      - uses: aspect-build/setup-aspect@ccc445383a7d4cea499744d823a7698ae077a407 # v2026.45.0
       # --all so an unmerged PR accumulates every missing version instead of only the latest
       - run: aspect mirror-releases --all
         env:
